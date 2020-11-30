@@ -16,7 +16,7 @@ This will be installed automatically after running prerequisites.sh but in case 
 * You can run any module at any time you wish to do but for every target, you should complete the subdomain enumeration first (not applicable for 101 Scan).
 * Recommended: Update and upgrade your operating system.
 * Optional: Add API keys in the config of subfinder and findomain for tweaking performance.
-* Port scanner does not scan for ports 80 and 443 so if the IP only contains only these two ports then the result will not be produced for the IP.
+* Port scanner scan for specific ports and does not scan 80 and 443 so if the IP only contains these two ports then the result will not be produced for the IP. You can change this to a full scan by removing those mentioned ports in portscan.sh
 * Recursive scan is implemented in feroxbuster with a depth of 3 on all alive subdomains.
 * Do not look for Nmap and Naabu rust scan do the best.
 * Used feroxbuster instead of ffuf,wfuzz because feroxbuster is faster.
