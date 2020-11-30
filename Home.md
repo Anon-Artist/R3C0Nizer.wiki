@@ -11,9 +11,6 @@ This will be installed automatically after running prerequisites.sh but in case 
 
 # Notes :writing_hand:
 
-* Set go path ~/.go/bin
-`echo "export PATH=$PATH:~/go/bin" | sudo tee -a ~/.bashrc`
-`source ~/.bashrc`
 * Always enter the domain like a target.xyz  
 * All outputs can be found in your home_directory/reconizer/target.xyz folder
 * You can run any module at any time you wish to do but for every target, you should complete the subdomain enumeration first (not applicable for 101 Scan).
