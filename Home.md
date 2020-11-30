@@ -23,9 +23,6 @@ Welcome to the R3C0Nizer wiki!
 * Do not look for Nmap and Naabu rust scan do the best.
 * Used feroxbuster instead of ffuf,wfuzz because feroxbuster is faster.
 
-# Demo :boom:
-![Demo](demo.png)
-
 # Notification Feature :dizzy:
 Added Telegram notification to notify completion of 101 Scan in a domain.
 * For this remove # from line 612 to 616 from src/101scan.sh 
