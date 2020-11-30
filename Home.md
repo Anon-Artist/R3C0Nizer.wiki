@@ -7,6 +7,7 @@ Welcome to the R3C0Nizer wiki!
 - chromium
 - docker
 - docker-compose
+This will be installed automatically after running prerequisites.sh but in case of python not work well blc and sublister gives weird output
 
 # Notes :writing_hand:
 
