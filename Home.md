@@ -2,12 +2,12 @@ Welcome to the R3C0Nizer wiki!
 
 # Prerequisites :1234: 
 
+This will be installed automatically after running prerequisites.sh but in case of python not work well blc and sublister gives weird output
 - Golang
 - python python3
 - chromium
 - docker
 - docker-compose
-This will be installed automatically after running prerequisites.sh but in case of python not work well blc and sublister gives weird output
 
 # Notes :writing_hand:
 
