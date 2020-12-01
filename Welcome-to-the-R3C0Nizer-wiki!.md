@@ -1,13 +1,3 @@
-Welcome to the R3C0Nizer wiki!
-
-# Prerequisites :1234: 
- 
-- Golang
-- python
-- chromium or chromium-browser
-- docker
-- docker-compose
-
 # Notes :writing_hand:
 
 * Always enter the domain like a target.xyz  
