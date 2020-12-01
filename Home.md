@@ -2,7 +2,7 @@ Welcome to the R3C0Nizer wiki!
 
 # Prerequisites :1234: 
 
-This will be installed automatically after running prerequisites.sh but in case of python not work well blc and sublister gives weird output
+All the prerequisites will be installed automatically after running prerequisites.sh but in case of python not work well blc and sublister gives weird output I recommend run it twice and read if any error occurs. 
 - Golang
 - python python3
 - chromium
